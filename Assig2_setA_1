@@ -1,0 +1,476 @@
+Log in
+Sign up for free
+
+    Assignment 2 : User Stories and Acceptance Criteria
+    Topic Name: Create user stories and develop specific acceptance criteria for
+    requirements.
+    Tools and Artefacts: Agile board tool, Documentation /Markdown
+    Tasks:
+    • Identify stakeholders and create 6–10 user stories using the format: As a <role>, I
+    want <goal>, so that <benefit>.
+    • Create acceptance criteria utilizing the Given-When-Then framework for a minimum
+    of six stories.
+    • Design the Definition of Ready (DoR) and Definition of Done (DoD) for the team.
+    Expected Outputs:
+    • User story backlog of 6 to 10 stories.
+    • Document outlining acceptance requirements.
+    • Definition of Ready (DoR) and Definition of Done (DoD) checklist.
+    21
+    Assignment 2 : User Stories and Acceptance Criteria
+    Create User Stories and Develop Specific Acceptance Criteria for Requirements
+    Objectives
+     To identify stakeholders and their needs
+     To write clear and meaningful user stories
+     To define acceptance criteria using Given–When–Then
+     To understand DoR and DoD concepts
+     To prepare Agile documentation using Markdown
+    Outcome
+    After completing this assignment, students will be able to:
+     Write effective Agile user stories
+     Define clear and testable acceptance criteria
+     Apply DoR and DoD in Agile projects
+     Manage requirements using Agile artefacts
+    Tools and Artefacts:
+     Agile Board Tool (GitHub Projects / Jira / Trello – any one)
+     Markdown Documentation
+    Introduction
+    In Agile software development, requirements are captured in the form of user stories rather
+    than detailed documents.
+    User stories help teams understand what the user needs and why, keeping the focus on
+    value delivery.
+    22
+    Acceptance criteria clearly define the conditions under which a user story is considered
+    complete. Agile teams commonly use the Given–When–Then format to write clear and
+    testable acceptance criteria.
+    Additionally, Definition of Ready (DoR) and Definition of Done (DoD) help ensure
+    consistency and quality throughout development.
+    This practical assignment introduces students to requirement articulation, validation,
+    and readiness using Agile best practices.
+    Traditional requirement documents are often lengthy and difficult to update. Agile replaces
+    them with lightweight user stories that encourage collaboration between stakeholders,
+    developers, and testers.
+    Key Agile artefacts include:
+     User Stories – capture user needs
+     Acceptance Criteria – define success conditions
+     Definition of Ready (DoR) – checks if a story is ready for development
+     Definition of Done (DoD) – ensures quality and completeness
+    These practices reduce ambiguity, improve quality, and speed up development.
+    Stakeholder Role
+    Student Uses the system to participate in events
+    Admin Manages events and approvals
+    Faculty Coordinator Monitors participation
+    System Tester Validates functionality
+    Management Reviews reports
+    User Story Backlog (6–10 Stories)
+    User Stories – Student Activity Management System
+    1. US-1:
+    As a student, I want to register on the system so that I can participate in activities.
+    23
+    2. US-2:
+    As a student, I want to log in securely so that my data remains protected.
+    3. US-3:
+    As a student, I want to view upcoming events so that I can choose events of interest.
+    4. US-4:
+    As a student, I want to register for an event so that my participation is recorded.
+    5. US-5:
+    As an admin, I want to add new events so that students can participate.
+    6. US-6:
+    As an admin, I want to approve student participation so that events are properly
+    managed.
+    7. US-7:
+    As a faculty coordinator, I want to view participation reports so that I can track
+    student involvement.
+    Acceptance Criteria (Given–When–Then)
+    US-1: Student Registration
+     Given the student is on the registration page
+     When valid details are entered
+     Then the system should create a new student account
+    US-2: Student Login
+     Given the student has a registered account
+     When correct credentials are entered
+     Then the student should be logged in successfully
+    US-3: View Events
+     Given the student is logged in
+     When the events page is opened
+     Then a list of upcoming events should be displayed
+    US-4: Event Registration
+     Given the student is logged in
+     When the student clicks on register for an event
+     Then the participation should be confirmed
+    24
+    US-5: Add Event
+     Given the admin is logged in
+     When event details are submitted
+     Then the event should be added to the system
+    US-6: Approve Participation
+     Given a student has registered for an event
+     When the admin approves the request
+     Then the student status should change to approved
+    Definition of Ready (DoR)
+    A user story is considered Ready when:
+     Clear description is available
+     Acceptance criteria are defined
+     Business value is confirmed
+     Dependencies are identified
+     Estimated by the team
+    Definition of Done (DoD)
+    A user story is considered Done when:
+     Code is completed and reviewed
+     Acceptance criteria are satisfied
+     Unit testing is completed
+     No critical bugs remain
+     Documentation is updated
+     Feature is deployed to test environment.
+    Sample Hands-On Tasks
+    25
+    Step 1: Create Repository & README
+     Create repository: Assignment-2-User-Stories
+     Add README.md
+    Step 2: Identify Stakeholders (Markdown)
+    ## Stakeholders
+    - Student
+    - Librarian
+    - Admin
+    26
+    Step 3: Write 6 User Stories
+    As a Student, I want to search books, so that I can find study material easily.
+    As a Student, I want to issue a book, so that I can borrow it.
+    As a Librarian, I want to add books, so that students can access them.
+    As a Librarian, I want to update book status, so that availability is accurate.
+    As an Admin, I want to manage users, so that access is controlled.
+    As an Admin, I want reports, so that usage can be monitored.
+    Step 4: Acceptance Criteria (3 Stories)
+     Given the student is logged in
+     When the student searches for a book
+     Then matching books should be displayed
+    Step 5: DoR & DoD
+    27
+    DoR
+     Story is clear
+     Acceptance criteria defined
+     Stakeholder identified
+    DoD
+     Story implemented
+     Tested
+     Documented
+    Sample Exercise:
+    Choose a simple system (example: Online Library Management System).
+
+    Below is a complete, ready-to-submit Assignment 2: User Stories and Acceptance Criteria based on the Online Library Management System mentioned in your sample exercise. It includes all the required sections in Markdown format.
+    Assignment 2: User Stories and Acceptance Criteria
+    Topic
+
+    Create User Stories and Develop Specific Acceptance Criteria for Requirements.
+    1. Introduction
+
+    Agile software development uses user stories to describe system requirements from the user's perspective. User stories help developers understand what users need and why they need it.
+
+    Acceptance criteria define the conditions that must be satisfied for a user story to be considered complete. The Given–When–Then framework is used to write clear and testable acceptance criteria.
+
+    The Definition of Ready (DoR) ensures that a user story is ready for development, while the Definition of Done (DoD) ensures that the completed work meets the required quality standards.
+    2. Objectives
+        To identify stakeholders and understand their requirements.
+        To create clear and meaningful user stories.
+        To define acceptance criteria using Given–When–Then.
+        To understand Definition of Ready (DoR) and Definition of Done (DoD).
+        To prepare Agile documentation using Markdown.
+    3. Project Description
+
+    Project Name: Online Library Management System
+
+    The Online Library Management System is designed to manage library activities digitally. Students can search for books, issue books, and check book availability. Librarians can add books, update book details, and manage book transactions. Administrators can manage users and generate reports.
+    4. Identify Stakeholders
+
+    The following stakeholders interact with the Online Library Management System.
+    Stakeholder	Role and Responsibilities
+    Student	Searches and issues books.
+    Librarian	Adds books and manages book records.
+    Admin	Manages users and system access.
+    Faculty	Views available books and library information.
+    Management	Reviews library usage reports.
+    System Tester	Tests and validates system functionality.
+    5. User Story Backlog (8 User Stories)
+    User Stories – Online Library Management System
+
+    US-1: Student Registration
+
+    As a student, I want to register on the library system so that I can access library services.
+
+    US-2: Student Login
+
+    As a student, I want to log in securely so that my personal information remains protected.
+
+    US-3: Search Books
+
+    As a student, I want to search for books so that I can easily find the required study materials.
+
+    US-4: Issue Books
+
+    As a student, I want to issue available books so that I can borrow them for studying.
+
+    US-5: View Book Availability
+
+    As a student, I want to check book availability so that I know whether a book can be borrowed.
+
+    US-6: Add Books
+
+    As a librarian, I want to add new books to the system so that students can access updated library collections.
+
+    US-7: Update Book Details
+
+    As a librarian, I want to update book information so that library records remain accurate.
+
+    US-8: Generate Reports
+
+    As an admin, I want to generate library reports so that I can monitor book transactions and library activities.
+    6. Acceptance Criteria (Given–When–Then)
+
+    Acceptance criteria define the expected behavior of each user story.
+    US-1: Student Registration
+        Given the student is on the registration page.
+        When the student enters valid details and submits the form.
+        Then the system should create a new student account.
+        And display a successful registration message.
+    US-2: Student Login
+        Given the student has a registered account.
+        When the student enters the correct username and password.
+        Then the system should authenticate the student.
+        And redirect the student to the dashboard.
+    US-3: Search Books
+        Given the student is logged into the system.
+        When the student enters a book title or author name in the search bar.
+        Then the system should display matching books.
+        And show relevant book details.
+    US-4: Issue Books
+        Given the student is logged in and the requested book is available.
+        When the student clicks the issue book button.
+        Then the system should record the book issue transaction.
+        And update the book availability status.
+    US-5: View Book Availability
+        Given the student is logged into the system.
+        When the student opens the book details page.
+        Then the system should display whether the book is available or issued.
+    US-6: Add Books
+        Given the librarian is logged into the system.
+        When the librarian enters valid book details and submits the form.
+        Then the system should add the new book to the library database.
+        And display a success message.
+    US-7: Update Book Details
+        Given the librarian is logged into the system.
+        When the librarian modifies the details of an existing book.
+        Then the system should save the updated information.
+        And display the latest book details.
+    US-8: Generate Reports
+        Given the admin is logged into the system.
+        When the admin selects the report generation option.
+        Then the system should generate a report containing book issue and return information.
+        And allow the admin to view the report.
+    7. Definition of Ready (DoR)
+
+    A user story is considered Ready when it satisfies the following conditions:
+    DoR Checklist
+        User story is clearly written.
+        Stakeholder and user role are identified.
+        Business value is clearly defined.
+        Acceptance criteria are documented.
+        Dependencies are identified.
+        Required resources are available.
+        Story is estimated by the development team.
+        Story is small enough to complete within a sprint.
+        No major doubts or ambiguities remain.
+    8. Definition of Done (DoD)
+
+    A user story is considered Done when all development and quality requirements are completed.
+    DoD Checklist
+        Code development is completed.
+        Code review is completed.
+        All acceptance criteria are satisfied.
+        Unit testing is completed.
+        Integration testing is completed wherever required.
+        No critical bugs remain.
+        Documentation is updated.
+        Feature is deployed to the test environment.
+        Final functionality is verified by the tester.
+        Product owner or stakeholder approval is received.
+    9. Agile Board Management
+
+    An Agile board tool such as GitHub Projects, Jira, or Trello can be used to manage the user story backlog.
+
+    The following columns can be created:
+    Backlog	To Do	In Progress	Testing	Done
+    New user stories	Ready stories	Development work	Testing work	Completed stories
+
+    Each user story can be added as a separate task or card and moved across the board according to its development status.
+    10. Expected Outputs
+
+    The following outputs are prepared for this assignment:
+        User Story Backlog: Eight user stories covering student, librarian, and admin requirements.
+        Acceptance Criteria: Given–When–Then acceptance criteria for all eight user stories.
+        Definition of Ready: Checklist to ensure stories are ready for development.
+        Definition of Done: Checklist to ensure completed stories meet quality standards.
+        Agile Board: Suggested board structure for managing and tracking user stories.
+    11. Conclusion
+
+    In this assignment, user stories and acceptance criteria were created for an Online Library Management System. Eight user stories were identified based on stakeholder requirements.
+
+    Acceptance criteria were defined using the Given–When–Then framework to make requirements clear and testable. Definition of Ready and Definition of Done checklists were also prepared to maintain development quality.
+
+    This assignment helped in understanding Agile requirement management, user story creation, acceptance criteria, and Agile documentation practices.
+
+    Practical submission tip: Save this assignment as README.md inside a GitHub repository named Assignment-2-User-Stories. You can also create an Agile board in GitHub Projects and add all eight user stories as individual cards.
+    Log in for more personalized help with writing, rewriting, and translation.
+    Continue with Google
+    Log in
+
+    Assignment:
+    Set A:
+    1. Stakeholder Identification
+    Identify and list at least five stakeholders involved in the system.
+    Mention the role and responsibility of each stakeholder.
+    2. User Story Creation
+    Create any 6 to 10 user stories using the standard Agile format:
+    As a <role>, I want <goal>, so that <benefit>.
+    Assignment – Set A
+    Topic: Stakeholder Identification and User Story Creation
+
+    Project Name: Online Library Management System
+    1. Stakeholder Identification
+
+    Stakeholders are individuals who interact with the system or are affected by its functionality.
+
+    The following are the stakeholders involved in the Online Library Management System:
+    Sr. No.	Stakeholder	Role	Responsibility
+    1	Student	User	Search for books, issue books, and check book availability.
+    2	Librarian	Library Manager	Add new books, update book details, and manage book records.
+    3	Admin	System Administrator	Manage user accounts and control system access.
+    4	Faculty	Staff Member	Search for academic books and access library resources.
+    5	Management	Decision Maker	Monitor library activities and review reports.
+    6	System Tester	Tester	Test system functionality and identify errors or bugs.
+    2. User Story Creation
+
+    User stories describe the requirements of a system from the user's point of view.
+
+    The following are eight user stories for the Online Library Management System.
+
+    US-1: Student Registration
+
+    As a student, I want to register on the library system, so that I can access library services.
+
+    US-2: Student Login
+
+    As a student, I want to log in securely, so that my personal information remains protected.
+
+    US-3: Search Books
+
+    As a student, I want to search for books, so that I can easily find the required study materials.
+
+    US-4: Issue Books
+
+    As a student, I want to issue available books, so that I can borrow them for studying.
+
+    US-5: Check Book Availability
+
+    As a student, I want to check book availability, so that I know whether a book is available for borrowing.
+
+    US-6: Add New Books
+
+    As a librarian, I want to add new books to the system, so that students can access new study materials.
+
+    US-7: Update Book Details
+
+    As a librarian, I want to update book information, so that library records remain accurate and up to date.
+
+    US-8: Generate Reports
+
+    As an admin, I want to generate library reports, so that I can monitor book transactions and library activities.
+    3. Conclusion
+
+    In this assignment, six stakeholders were identified along with their roles and responsibilities. Eight user stories were created using the standard Agile format.
+
+    These user stories help understand the requirements of students, librarians, and administrators and provide a clear direction for developing the Online Library Management System.
+
+    step by step
+
+    Let's complete Assignment – Set A step by step using the Online Library Management System. You can write each step in your practical notebook or create it in a Markdown file.
+    Assignment – Set A
+    Stakeholder Identification and User Story Creation
+    Step 1: Select the Project
+
+    First, choose a system for your assignment.
+
+    Project Name: Online Library Management System
+
+    Description: An Online Library Management System is used to manage library activities digitally. Students can search and issue books, while librarians can manage books and administrators can manage users and generate reports.
+    Step 2: Identify Stakeholders
+
+    Identify the people who interact with the system.
+
+    We will identify six stakeholders:
+        Student
+        Librarian
+        Admin
+        Faculty
+        Management
+        System Tester
+    Step 3: Write Stakeholders' Roles and Responsibilities
+
+    Create the following table in your assignment.
+    Sr. No.	Stakeholder	Role	Responsibility
+    1	Student	User	Search and issue books.
+    2	Librarian	Library Manager	Add books and update book details.
+    3	Admin	Administrator	Manage users and system access.
+    4	Faculty	Staff Member	Search and access academic books.
+    5	Management	Decision Maker	Monitor library activities and reports.
+    6	System Tester	Tester	Test the system and identify errors.
+
+    Step 4: Understand the User Story Format
+
+    A user story describes what a user wants from the system and why.
+
+    Use this standard Agile format:
+
+    As a <role>, I want <goal>, so that <benefit>.
+
+    Example:
+        Role: Student
+        Goal: Search for books
+        Benefit: Find study materials easily.
+
+    Final user story:
+
+    As a student, I want to search for books, so that I can find study materials easily.
+    Step 5: Create User Stories
+
+    Now create eight user stories for your project.
+
+    US-1: Student Registration
+
+    As a student, I want to register on the library system, so that I can access library services.
+
+    US-2: Student Login
+
+    As a student, I want to log in securely, so that my personal information remains protected.
+
+    US-3: Search Books
+
+    As a student, I want to search for books, so that I can easily find the required study materials.
+
+    US-4: Issue Books
+
+    As a student, I want to issue available books, so that I can borrow them for studying.
+
+    US-5: Check Book Availability
+
+    As a student, I want to check book availability, so that I know whether a book is available for borrowing.
+
+    US-6: Add New Books
+
+    As a librarian, I want to add new books to the system, so that students can access new study materials.
+
+    US-7: Update Book Details
+
+    As a librarian, I want to update book information, so that library records remain accurate.
+
+    US-8: Generate Reports
+
+    As an admin, I want to generate library reports, so that I can monitor library activities.
